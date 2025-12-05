@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PT Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #F4F5F9;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.swiper-wrapper {
+  align-items: stretch;
+}
+
+.swiper-slide {
+  height: auto;
+}
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+  .swiper-pagination {
+    position: relative !important;
+    bottom: auto !important;
+    margin-top: 20px;
+  }
+
+  .swiper-pagination-bullet {
+    width: 6px;
+    height: 6px;
+    background: rgba(66, 86, 122, 0.4);
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: #42567A;
+    transform: scale(1.2);
+  }
+}
